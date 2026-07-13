@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Invitacion | Jardin de Invierno</title>
+    <meta
+      name="description"
+      content="Landing de invitacion para un evento especial, con fecha, lugar, dress code y confirmacion de asistencia."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="invitation-shell">
+      <a class="floating-rsvp" href="#confirmar">Confirmar asistencia</a>
+
+      <section class="cover" aria-label="Portada de la invitacion">
+        <div class="cover__paper">
+          <p class="eyebrow">17.06.2026</p>
+          <h1>Jardin de Invierno</h1>
+          <p class="subtitle">Una invitacion para celebrar</p>
+          <a class="seal" href="#invitacion" aria-label="Abrir invitacion">
+            <span>abrir</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="hero" id="invitacion" aria-label="Presentacion del evento">
+        <img class="hero__art" src="assets/fondo-floral.png" alt="Ilustracion floral en acuarela" />
+        <div class="hero__content">
+          <p class="eyebrow">Evento especial</p>
+          <h2>Estas invitado</h2>
+          <p>
+            Preparamos una noche para encontrarnos, brindar y disfrutar de una
+            celebracion intima entre flores, musica y buena compania.
+          </p>
+        </div>
+      </section>
+
+      <section class="info-strip" aria-label="Resumen del evento">
+        <div>
+          <span>Fecha</span>
+          <strong>17 jun</strong>
+        </div>
+        <div>
+          <span>Hora</span>
+          <strong>20:30</strong>
+        </div>
+        <div>
+          <span>Lugar</span>
+          <strong>La Rosaleda</strong>
+        </div>
+      </section>
+
+      <section class="letter" aria-label="Carta de invitacion">
+        <div class="paper-card">
+          <p class="script">Con carino</p>
+          <h2>te esperamos</h2>
+          <p>
+            Esta invitacion es para vos. Queremos compartir una velada especial
+            con las personas que hacen que cada momento tenga mas sentido.
+          </p>
+          <time datetime="2026-06-17">17 de junio de 2026</time>
+        </div>
+      </section>
+
+      <section class="details" aria-label="Informacion del evento">
+        <article class="detail-block">
+          <span class="detail-block__icon" aria-hidden="true">✦</span>
+          <p class="eyebrow">Lugar del encuentro</p>
+          <h2>La Rosaleda</h2>
+          <p>Av. de los Jazmines 1840, San Miguel de Tucuman</p>
+          <a href="https://maps.google.com/?q=San+Miguel+de+Tucuman" target="_blank" rel="noreferrer">
+            Ver mapa
+          </a>
+        </article>
+
+        <article class="detail-block">
+          <span class="detail-block__icon" aria-hidden="true">◌</span>
+          <p class="eyebrow">Horario</p>
+          <h2>20:30 hs</h2>
+          <p>Los esperamos para recibirlos con una copa y comenzar puntuales.</p>
+        </article>
+      </section>
+
+      <section class="agenda" aria-label="Agenda del evento">
+        <p class="eyebrow">Programa</p>
+        <h2>La noche</h2>
+        <ol>
+          <li><span>20:30</span><strong>Recepcion y bienvenida</strong></li>
+          <li><span>21:15</span><strong>Cena y brindis</strong></li>
+          <li><span>23:00</span><strong>Musica y celebracion</strong></li>
+        </ol>
+      </section>
+
+      <section class="dress-code" aria-label="Codigo de vestimenta">
+        <p class="eyebrow">Dress code</p>
+        <h2>Elegante jardin</h2>
+        <p>Una paleta suave para acompanar la noche.</p>
+        <div class="palette" aria-label="Paleta sugerida">
+          <span style="--color: #f2dedb"></span>
+          <span style="--color: #dca9b5"></span>
+          <span style="--color: #c78398"></span>
+          <span style="--color: #b8b797"></span>
+          <span style="--color: #6f7547"></span>
+        </div>
+      </section>
+
+      <section class="countdown" aria-label="Cuenta regresiva">
+        <p class="script">Nos vemos pronto</p>
+        <div class="timer" data-event-date="2026-06-17T20:30:00-03:00">
+          <div><strong data-days>00</strong><span>dias</span></div>
+          <div><strong data-hours>00</strong><span>horas</span></div>
+          <div><strong data-minutes>00</strong><span>min</span></div>
+          <div><strong data-seconds>00</strong><span>seg</span></div>
+        </div>
+      </section>
+
+      <section class="rsvp" id="confirmar" aria-label="Confirmacion de asistencia">
+        <p class="eyebrow">Confirmacion</p>
+        <h2>Queremos contar con vos</h2>
+        <p>Por favor confirma tu asistencia antes del 20 de mayo.</p>
+        <a
+          class="button"
+          href="https://wa.me/5493810000000?text=Hola%2C%20confirmo%20mi%20asistencia%20al%20evento"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Confirmar por WhatsApp
+        </a>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

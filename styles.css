@@ -1,0 +1,478 @@
+:root {
+  --ink: #302d25;
+  --muted: #6f6a59;
+  --cream: #fff8e8;
+  --paper: #fffaf0;
+  --rose: #d796a8;
+  --deep-rose: #9e5d72;
+  --sage: #8e946b;
+  --olive: #596037;
+  --shadow: 0 22px 60px rgba(49, 57, 31, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Georgia", "Times New Roman", serif;
+  background:
+    linear-gradient(rgba(50, 62, 38, 0.42), rgba(78, 82, 53, 0.38)),
+    url("assets/fondo-floral.png") center / cover fixed,
+    #7c825e;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255, 248, 232, 0.35), transparent 32rem),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.12), transparent 28%, rgba(32, 42, 26, 0.18));
+  mix-blend-mode: soft-light;
+}
+
+a {
+  color: inherit;
+}
+
+.invitation-shell {
+  width: min(100%, 460px);
+  margin: 0 auto;
+  background: var(--cream);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.floating-rsvp {
+  position: fixed;
+  z-index: 20;
+  left: 50%;
+  bottom: 16px;
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 18px;
+  color: #fffaf0;
+  font-family: Arial, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  white-space: nowrap;
+  background: rgba(89, 96, 55, 0.94);
+  border: 1px solid rgba(255, 248, 232, 0.42);
+  border-radius: 999px;
+  box-shadow: 0 14px 30px rgba(37, 45, 26, 0.28);
+  transform: translateX(-50%);
+}
+
+section {
+  position: relative;
+  padding: 72px 26px;
+}
+
+.cover {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 28px;
+  background:
+    linear-gradient(rgba(255, 250, 240, 0.82), rgba(255, 250, 240, 0.76)),
+    url("assets/fondo-floral.png") center / cover;
+}
+
+.cover__paper {
+  width: min(100%, 380px);
+  min-height: 80svh;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 18px;
+  padding: 42px 22px;
+  text-align: center;
+  border: 1px solid rgba(151, 129, 78, 0.22);
+  background:
+    linear-gradient(rgba(255, 252, 244, 0.84), rgba(255, 249, 236, 0.88)),
+    repeating-linear-gradient(90deg, rgba(112, 96, 57, 0.04) 0 1px, transparent 1px 5px);
+}
+
+.cover h1,
+.hero h2,
+.letter h2,
+.details h2,
+.dress-code h2,
+.rsvp h2 {
+  margin: 0;
+  font-weight: 400;
+  line-height: 0.92;
+}
+
+.cover h1 {
+  max-width: 8.5ch;
+  color: var(--deep-rose);
+  font-size: clamp(3.2rem, 15vw, 5.4rem);
+  font-style: italic;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--sage);
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  text-transform: uppercase;
+}
+
+.seal {
+  position: relative;
+  width: 148px;
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  margin-top: 18px;
+  color: transparent;
+  text-decoration: none;
+  background: url("assets/sello-abrir.png") center / 116% no-repeat;
+  border-radius: 50%;
+  filter: drop-shadow(0 16px 18px rgba(54, 65, 37, 0.34));
+  transform: rotate(-2deg);
+}
+
+.seal span {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.hero {
+  min-height: 720px;
+  padding: 0;
+  display: grid;
+  align-items: end;
+  background: #fdf5e5;
+}
+
+.hero__art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__content {
+  position: relative;
+  padding: 58px 28px 74px;
+  text-align: center;
+  background: linear-gradient(transparent, rgba(255, 248, 232, 0.95) 24%, var(--cream));
+}
+
+.hero h2 {
+  margin-top: 10px;
+  color: var(--deep-rose);
+  font-size: clamp(4.2rem, 19vw, 6rem);
+  font-style: italic;
+}
+
+.hero p:last-child,
+.paper-card p,
+.detail-block p,
+.agenda p,
+.dress-code p,
+.rsvp p {
+  margin: 16px auto 0;
+  max-width: 31ch;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.info-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  padding: 0;
+  background: rgba(89, 96, 55, 0.24);
+}
+
+.info-strip div {
+  min-width: 0;
+  padding: 22px 6px;
+  text-align: center;
+  background: #fffaf0;
+}
+
+.info-strip span,
+.info-strip strong {
+  display: block;
+}
+
+.info-strip span {
+  color: var(--sage);
+  font-family: Arial, sans-serif;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.info-strip strong {
+  margin-top: 8px;
+  color: var(--ink);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.letter {
+  background:
+    linear-gradient(rgba(255, 248, 232, 0.72), rgba(255, 248, 232, 0.86)),
+    url("assets/fondo-floral.png") center 65% / cover;
+}
+
+.paper-card {
+  padding: 42px 26px;
+  text-align: center;
+  border: 1px solid rgba(89, 96, 55, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 252, 244, 0.88);
+  box-shadow: 0 14px 38px rgba(83, 80, 55, 0.14);
+}
+
+.script {
+  margin: 0;
+  color: var(--deep-rose);
+  font-size: 3rem;
+  font-style: italic;
+  line-height: 0.9;
+}
+
+.paper-card h2 {
+  margin-top: 6px;
+  color: var(--ink);
+  font-size: 1.15rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.paper-card time {
+  display: inline-block;
+  margin-top: 28px;
+  color: var(--deep-rose);
+  font-size: 1.55rem;
+  font-style: italic;
+}
+
+.details {
+  display: grid;
+  gap: 18px;
+  background: linear-gradient(#f9f0dc, #fff8e8);
+}
+
+.detail-block {
+  padding: 30px 22px;
+  text-align: center;
+  border-block: 1px solid rgba(89, 96, 55, 0.2);
+}
+
+.detail-block__icon {
+  display: inline-grid;
+  width: 42px;
+  aspect-ratio: 1;
+  place-items: center;
+  margin-bottom: 14px;
+  color: var(--olive);
+  border: 1px solid rgba(89, 96, 55, 0.35);
+  border-radius: 50%;
+}
+
+.detail-block h2,
+.dress-code h2,
+.rsvp h2 {
+  margin-top: 8px;
+  color: var(--ink);
+  font-size: 2.4rem;
+  font-style: italic;
+}
+
+.detail-block a {
+  display: inline-block;
+  margin-top: 16px;
+  color: var(--deep-rose);
+  text-underline-offset: 4px;
+}
+
+.agenda {
+  text-align: center;
+  background:
+    linear-gradient(rgba(255, 248, 232, 0.9), rgba(255, 248, 232, 0.86)),
+    url("assets/fondo-floral.png") center 35% / cover;
+}
+
+.agenda h2 {
+  margin: 8px 0 0;
+  color: var(--deep-rose);
+  font-size: 3.6rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 0.92;
+}
+
+.agenda ol {
+  display: grid;
+  gap: 12px;
+  margin: 30px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.agenda li {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 0;
+  text-align: left;
+  border-top: 1px solid rgba(89, 96, 55, 0.18);
+}
+
+.agenda li:last-child {
+  border-bottom: 1px solid rgba(89, 96, 55, 0.18);
+}
+
+.agenda li span {
+  color: var(--deep-rose);
+  font-size: 1.25rem;
+  font-style: italic;
+}
+
+.agenda li strong {
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  text-transform: uppercase;
+}
+
+.dress-code {
+  text-align: center;
+  background:
+    linear-gradient(rgba(255, 250, 240, 0.84), rgba(255, 248, 232, 0.92)),
+    url("assets/fondo-floral.png") center / cover;
+}
+
+.palette {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.palette span {
+  width: 38px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(62, 58, 42, 0.14);
+  border-radius: 50%;
+  background: var(--color);
+}
+
+.countdown {
+  padding-block: 64px;
+  text-align: center;
+  background: #fffaf0;
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 6px;
+  margin-top: 28px;
+  padding: 13px;
+  border: 1px solid rgba(215, 150, 168, 0.42);
+  border-radius: 8px;
+}
+
+.timer div {
+  min-width: 0;
+  padding: 14px 4px;
+  background: rgba(215, 150, 168, 0.1);
+}
+
+.timer strong {
+  display: block;
+  color: var(--deep-rose);
+  font-size: 1.55rem;
+  font-weight: 400;
+  line-height: 1;
+}
+
+.timer span {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.rsvp {
+  padding-bottom: 88px;
+  text-align: center;
+  background:
+    linear-gradient(rgba(255, 248, 232, 0.78), var(--cream)),
+    url("assets/fondo-floral.png") center bottom / cover;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  margin-top: 26px;
+  padding: 0 24px;
+  color: #fffaf0;
+  font-family: Arial, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: var(--olive);
+  border-radius: 999px;
+  box-shadow: 0 12px 24px rgba(89, 96, 55, 0.24);
+}
+
+@media (min-width: 760px) {
+  .invitation-shell {
+    margin-block: 42px;
+    border-radius: 8px;
+  }
+
+  .floating-rsvp {
+    bottom: 28px;
+  }
+
+  body {
+    background-size: min(1000px, 88vw), cover;
+  }
+}
