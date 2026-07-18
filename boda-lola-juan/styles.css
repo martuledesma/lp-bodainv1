@@ -1,0 +1,522 @@
+:root {
+  --ink: #161616;
+  --muted: #67625d;
+  --line: #ddd8d1;
+  --paper: #fffdf8;
+  --soft: #f2f0ea;
+  --charcoal: #262626;
+  --shadow: 0 24px 70px rgba(0, 0, 0, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  font-family: "Inter", Arial, sans-serif;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.76), rgba(255, 255, 255, 0.76)),
+    url("assets/lola-juan-rings.jpg") center / cover fixed,
+    #e6e2dc;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.site-shell {
+  width: min(100%, 520px);
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+section {
+  position: relative;
+  padding: 74px 28px;
+}
+
+.cover {
+  min-height: 100svh;
+  display: grid;
+  align-items: end;
+  padding: 0;
+  color: #fff;
+  background: #111;
+}
+
+.cover__image,
+.cover__shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.cover__image {
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+.cover__shade {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.02), rgba(0, 0, 0, 0.42)),
+    linear-gradient(90deg, rgba(0, 0, 0, 0.2), transparent 52%);
+}
+
+.cover__letter {
+  position: relative;
+  width: calc(100% - 48px);
+  margin: 0 auto 28px;
+  padding: 38px 22px 34px;
+  text-align: center;
+  color: var(--ink);
+  border: 1px solid rgba(255, 253, 248, 0.5);
+  background: rgba(255, 253, 248, 0.68);
+  backdrop-filter: blur(2px);
+}
+
+.kicker {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+.cover h1 {
+  margin: 12px 0 22px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(3.65rem, 16vw, 5.9rem);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 0.88;
+}
+
+.cover h1 span {
+  display: block;
+  font-family: "Allura", cursive;
+  font-size: 0.62em;
+  line-height: 0.9;
+}
+
+.cover__date {
+  margin: 0 auto 28px;
+  max-width: 24ch;
+  color: var(--muted);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.primary-button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 26px;
+  color: var(--paper);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  text-transform: uppercase;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.primary-button--dark {
+  width: 100%;
+}
+
+.intro {
+  display: grid;
+  gap: 34px;
+  text-align: center;
+  background: var(--paper);
+}
+
+.intro__media {
+  width: min(100%, 340px);
+  margin: 0 auto;
+  border: 1px solid var(--line);
+  padding: 10px;
+}
+
+.intro__media img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+.script {
+  margin: 0;
+  font-family: "Allura", cursive;
+  font-size: clamp(3.7rem, 15vw, 5.7rem);
+  line-height: 0.8;
+}
+
+.intro h2,
+.countdown h2,
+.section-heading h2,
+.gift h2,
+.closing h2 {
+  margin: 12px auto 0;
+  max-width: 11ch;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(2.55rem, 10vw, 4.15rem);
+  font-weight: 400;
+  line-height: 0.92;
+}
+
+.intro p:last-child,
+.section-heading p:last-child,
+.gift p,
+.timeline p {
+  margin: 18px auto 0;
+  max-width: 34ch;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+.event-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  padding: 0;
+  background: var(--line);
+}
+
+.event-summary div {
+  min-width: 0;
+  padding: 22px 8px;
+  text-align: center;
+  background: #faf8f2;
+}
+
+.event-summary span,
+.event-summary strong {
+  display: block;
+}
+
+.event-summary span {
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.event-summary strong {
+  margin-top: 8px;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.countdown {
+  text-align: center;
+  color: #f8f5ef;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.58)),
+    url("assets/lola-juan-walk.jpg") center / cover;
+}
+
+.countdown .kicker {
+  color: rgba(248, 245, 239, 0.72);
+}
+
+.timer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  margin-top: 34px;
+  border: 1px solid rgba(248, 245, 239, 0.55);
+  background: rgba(248, 245, 239, 0.35);
+}
+
+.timer div {
+  min-width: 0;
+  padding: 18px 4px 16px;
+  background: rgba(0, 0, 0, 0.22);
+}
+
+.timer strong {
+  display: block;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(1.75rem, 8vw, 2.7rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.timer span {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  text-align: center;
+}
+
+.itinerary {
+  background: var(--paper);
+}
+
+.timeline {
+  display: grid;
+  gap: 0;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 82px 1fr;
+  gap: 18px;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+
+.timeline li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.timeline time {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.45rem;
+}
+
+.timeline h3 {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.timeline p {
+  margin: 8px 0 0;
+}
+
+.gift {
+  display: grid;
+  gap: 30px;
+  background: #f3f1eb;
+}
+
+.gift img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+.bank-card {
+  display: grid;
+  gap: 1px;
+  margin: 28px 0 0;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.bank-card div {
+  padding: 14px 16px;
+  background: var(--paper);
+}
+
+.bank-card dt {
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.bank-card dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1.18rem;
+}
+
+.rsvp {
+  background: var(--paper);
+}
+
+.rsvp-form {
+  display: grid;
+  gap: 18px;
+  margin-top: 34px;
+}
+
+.field {
+  display: grid;
+  gap: 9px;
+  text-align: left;
+}
+
+.field span,
+.guest-card legend {
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+input,
+textarea {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 13px;
+  color: var(--ink);
+  font: inherit;
+  background: #faf8f2;
+  border: 1px solid var(--line);
+  border-radius: 0;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.guest-list {
+  display: grid;
+  gap: 14px;
+}
+
+.guest-card {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+}
+
+.guest-card legend {
+  padding: 0 6px;
+}
+
+.guest-fields {
+  display: grid;
+  gap: 12px;
+}
+
+.meal-field textarea {
+  min-height: 96px;
+}
+
+.form-message {
+  min-height: 22px;
+  margin: 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+.form-message a {
+  display: inline-block;
+  margin-left: 6px;
+  color: var(--ink);
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.closing {
+  min-height: 620px;
+  display: grid;
+  align-content: end;
+  padding-bottom: 54px;
+  color: #fff;
+  text-align: center;
+  background: #111;
+}
+
+.closing img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: grayscale(1);
+}
+
+.closing::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 20%, rgba(0, 0, 0, 0.72));
+}
+
+.closing .script,
+.closing h2 {
+  position: relative;
+  z-index: 1;
+}
+
+.closing h2 {
+  margin-top: 6px;
+}
+
+@media (min-width: 760px) {
+  .site-shell {
+    width: min(100%, 980px);
+    margin: 42px auto;
+  }
+
+  section {
+    padding-inline: 38px;
+  }
+
+  .cover__letter {
+    width: min(78%, 390px);
+  }
+
+  .gift {
+    grid-template-columns: minmax(360px, 0.95fr) minmax(320px, 1fr);
+    align-items: center;
+    gap: 54px;
+    min-height: 680px;
+  }
+
+  .gift img {
+    height: min(72vh, 620px);
+    aspect-ratio: auto;
+  }
+
+  .gift h2 {
+    margin-left: 0;
+    margin-right: 0;
+    max-width: 12ch;
+  }
+}
